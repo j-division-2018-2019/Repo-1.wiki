@@ -1,1 +1,20 @@
-Welcome to the Repo-1 wiki!
+## COURSE PROJECT ON "ROPE WALKING ROBOT"
+By Team no 1 of Section-J (EVEN SEMESTER)
+
+# UNDER THE GUIDANCE OF
+## MR SANJEEV KAVALE
+
+1)Need statement  "Rope walking robot"
+
+2)Team: Batch no :J-1
+
+3)Client: Mr Sanjeev Kavale
+
+## MEMBERS IN THE TEAM
+  MEGHA SOMARADDER
+
+  KRUTIKA S NARAYANKAR
+
+  MOHAMMED MUDASSIR SOUDAGAR
+
+  KARTHIK C PATIL
