@@ -6,7 +6,7 @@ Throughout the history of robot development, most of the subjects are based on w
 
 Robotics is an exciting field in engineering and natural sciences. Robotics has already made a significant contribution to many industries with the widespread use of industrial robots for tasks such as assembly, welding, painting, and handling materials. In parallel, we have witnessed the emergence of special robots which can undertake assistive jobs, such as search and rescue, de-mining, surveillance, exploration, and security functions. Indeed, the interest in mobile machines, such as climbing and walking robots, has broadened the scope of investigation in robotics. This volume covers broad topics related to mobile machines in general, and climbing and walking robots in particular
  
-# some existing solutions for our project
+# Some existing solutions for our project
 # 1.Piston mechanism based robot
 The conceptual design of the robot, which is based on a box-shaped compartment. Fig. 1b shows the main
 parts of the robot that performed piston mechanism. Unlike most of other robots’ structures for which the bases were made
@@ -39,4 +39,19 @@ with the help from the 2 clampers, the linear motion will be used to climb the r
 7 Limit switch
 
 8 LEDs
+# 2 Simple rope walking robot
+It is a robot which can climb a rope.The idea was to reach ceiling but stop a few inches beneath for a couple of seconds and then go back down and also stop a few inches above the floor for a few seconds.It can be some kind of a delivery system for a small objects
+# Possible upgrades
+1 adding second sensor to simplify readind distance
+2 extending the range of climbing by sorting distance in two distances
+3 Adapting robot to various types of ropes by simplifying the installation on it
+# components
+ 1 Ultrasonic sensor
 
+2 Robo core
+
+3 1 battery of 9 volts
+
+4 servo motor
+
+5 Pin cable
