@@ -1,3 +1,6 @@
+# Need Statement 
+There is a need of a smart machine which can move on rope and can carry some payload. 
+
  ## Introduction
 Throughout the history of robot development, most of the subjects are based on wheeled mobile robots and are moving on the floor. ... It is a robot that climbs along a rope and therefore can move across the space through the rope. This robot needs only a DC motor and two servo motors for the climbing operation.
 
