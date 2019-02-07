@@ -38,16 +38,16 @@ with the help from the 2 clampers, the linear motion will be used to climb the r
 
 7 Limit switch
 
-8 LEDs
+8 LED's
 
 ![Fig 1](http://www.simpleimageresizer.com/_uploads/photos/adf0d420/Rear-view-of-the-proposed-model.jpg)
 
-[video for the model](https://www.youtube.com/watch?v=m5gP6hXR28I)
+[video for the piston based mechanism based robot](https://www.youtube.com/watch?v=m5gP6hXR28I)
 
 # 2 Simple rope walking robot
 It is a robot which can climb a rope.The idea was to reach ceiling but stop a few inches beneath for a couple of seconds and then go back down and also stop a few inches above the floor for a few seconds.It can be some kind of a delivery system for a small objects
 # Possible upgrades
-1 adding second sensor to simplify readind distance
+1 adding second sensor to simplify reading distance
 2 extending the range of climbing by sorting distance in two distances
 3 Adapting robot to various types of ropes by simplifying the installation on it
 # components
@@ -61,7 +61,7 @@ It is a robot which can climb a rope.The idea was to reach ceiling but stop a fe
 
 5 Pin cable
 
-[video for the model](https://www.youtube.com/watch?v=pgtKwCLNf2Y)
+[video for the simple rope walking robot](https://www.youtube.com/watch?v=pgtKwCLNf2Y)
 
 # 3 Rope climbing robot with surveillance capability
 
@@ -130,5 +130,5 @@ robot in practical situations.
 
 10 Camera
 
-[video for the model](https://www.youtube.com/watch?v=6WCSvenmQAg)
+[video for the model rope climbing robot with surveillance capability](https://www.youtube.com/watch?v=6WCSvenmQAg)
 
