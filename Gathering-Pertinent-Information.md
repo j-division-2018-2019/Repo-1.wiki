@@ -4,11 +4,11 @@ There is a need of a smart machine which can move on rope and can carry some pay
  ## Introduction to our project
 Throughout the history of robot development, most of the subjects are based on wheeled mobile robots and are moving on the floor.It is a robot that climbs along a rope and therefore can move across the space through the rope. This robot needs only a DC motor and two servo motors for the climbing operation.
 
-Robotics is an exciting field in engineering and natural sciences. Robotics has already made a significant contribution to many industries with the widespread use of industrial robots for tasks such as assembly, welding, painting, and handling materials. In parallel, we have witnessed the emergence of special robots which can undertake assistive jobs, such as search and rescue, de-mining, surveillance, exploration, and security functions. Indeed, the interest in mobile machines, such as climbing and walking robots, has broadened the scope of investigation in robotics. This volume covers broad topics related to mobile machines in general, and climbing and walking robots in particular
+Robotics is an exciting field in engineering and natural sciences. Robotics has already made a significant contribution to many industries with the widespread use of industrial robots for tasks such as assembly, welding, painting, and handling materials. In parallel, we have witnessed the emergence of special robots which can undertake assistive jobs, such as search and rescue, de-mining, surveillance, exploration, and security functions. Indeed, the interest in mobile machines, such as climbing and walking robots, has broadened the scope of investigation in robotics. 
  
 # Some existing solutions for our project
 # 1.Piston mechanism based robot
-The conceptual design of the robot, which is based on a box-shaped compartment. Fig. 1b shows the main
+The conceptual design of the robot, which is based on a box-shaped compartment. Fig. 1 shows the main
 parts of the robot that performed piston mechanism. Unlike most of other robots’ structures for which the bases were made
 from metals’ frames, this rope climbing robot’s base frame is a box-shaped compartment made from perspex. Other
 components and links are attached around the compartment to stabilize and lower its center of gravity to reduce the risk of
@@ -71,7 +71,7 @@ In all rope climbing robots two aspects are important,
 grip on the rope and smoothness while movement.
 These two characteristics are important to carry a
 weight with a robot and easily to maintain an overall
-stability of the robot. Our designed robot is planned to
+stability of the robot. The designed robot is planned to
 climb ropes vertically and horizontally and can be
 manually controlled through a wireless transceiver
 regardless of the nature of the rope or characteristics
@@ -85,7 +85,7 @@ In all rope climbing robots two aspects are important,
 grip on the rope and smoothness while movement.
 These two characteristics are important to carry a
 weight with a robot and easily to maintain an overall
-stability of the robot. Our designed robot is planned to
+stability of the robot. The designed robot is planned to
 climb ropes vertically and horizontally and can be
 manually controlled through a wireless transceiver
 regardless of the nature of the rope or characteristics
