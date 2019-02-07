@@ -4,8 +4,7 @@
 # Description of the Need statement
 There is a need of a smart machine which can move on rope and can carry some payload.
 
-# Case Study
- Designers:
+#  Designers:
 
 1 Megha Somaradder(1059)
 
@@ -17,15 +16,15 @@ There is a need of a smart machine which can move on rope and can carry some pay
 
 #  Client: Mr Sanjeev Kavale
 Sl.no|Questions such as|Answers|Category
--|-|-|-
-1|What the robot should do?|It should be able to walk on rope and carry some payload|Function
-2|What is the load that the robot can carry?|It should can carry maximum load of 50g|constraint
-3|How much the robot can cost?|It should be cost effective|Objective
-4|Should the robot be wired or wireless?|It should be wireless|Objective
-5|what should be the dimensions of the robot?|It should have maximum of the volume 12x8x8 inch|constraint
-6|what should be the safety measures of the robot should be?|It should be safe as possible|objective   
-7|What is the maximum weight of the robot?|The robot should be light weighted so that it can walk on the rope|Constraint
-8|What should be the speed of the robot?|The robot should move as fast as possible|Objective
+-|-|-
+1|What the robot should do?|Function
+2|What is the load that the robot can carry|constraint
+3|How much the robot can cost?|Objective
+4|Should the robot be wired or wireless?|Objective
+5|what should be the dimensions of the robot?|constraint
+6|what should be the safety measures of the robot should be?|objective   
+7|What is the maximum weight of the robot?|Constraint
+8|What should be the speed of the robot?|Objective
 
 # Information through basic survey
 
