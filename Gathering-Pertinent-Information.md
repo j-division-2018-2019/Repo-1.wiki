@@ -39,6 +39,11 @@ with the help from the 2 clampers, the linear motion will be used to climb the r
 7 Limit switch
 
 8 LEDs
+
+![image of the model](http://www.simpleimageresizer.com/_uploads/photos/adf0d420/Rear-view-of-the-proposed-model.jpg)
+
+[video for the model](https://www.youtube.com/watch?v=m5gP6hXR28I)
+
 # 2 Simple rope walking robot
 It is a robot which can climb a rope.The idea was to reach ceiling but stop a few inches beneath for a couple of seconds and then go back down and also stop a few inches above the floor for a few seconds.It can be some kind of a delivery system for a small objects
 # Possible upgrades
@@ -55,3 +60,74 @@ It is a robot which can climb a rope.The idea was to reach ceiling but stop a fe
 4 servo motor
 
 5 Pin cable
+
+[video for the model](https://www.youtube.com/watch?v=pgtKwCLNf2Y)
+
+# # 3 Rope climbing robot with surveillance capability
+
+# Design of the Proposed Rope Climbing Robot 
+
+In all rope climbing robots two aspects are important,
+grip on the rope and smoothness while movement.
+These two characteristics are important to carry a
+weight with a robot and easily to maintain an overall
+stability of the robot. Our designed robot is planned to
+climb ropes vertically and horizontally and can be
+manually controlled through a wireless transceiver
+regardless of the nature of the rope or characteristics
+such as size of the rope, whether the rope vertical or
+horizontal directional and whether the rope is having
+some obstacles like knots or bend at some points on the
+rope. The robot is planned to have, the design is simple
+as possible and overall cost is minimized for use the
+robot in practical situations.
+In all rope climbing robots two aspects are important,
+grip on the rope and smoothness while movement.
+These two characteristics are important to carry a
+weight with a robot and easily to maintain an overall
+stability of the robot. Our designed robot is planned to
+climb ropes vertically and horizontally and can be
+manually controlled through a wireless transceiver
+regardless of the nature of the rope or characteristics
+such as size of the rope, whether the rope vertical or
+horizontal directional and whether the rope is having
+some obstacles like knots or bend at some points on the
+rope. The robot is planned to have, the design is simple
+as possible and overall cost is minimized for use the
+robot in practical situations.
+In all rope climbing robots two aspects are important,
+grip on the rope and smoothness while movement.
+These two characteristics are important to carry a
+weight with a robot and easily to maintain an overall
+stability of the robot. Our designed robot is planned to
+climb ropes vertically and horizontally and can be
+manually controlled through a wireless transceiver
+regardless of the nature of the rope or characteristics
+such as size of the rope, whether the rope vertical or
+horizontal directional and whether the rope is having
+some obstacles like knots or bend at some points on the
+rope. The robot is planned to have, the design is simple
+as possible and overall cost is minimized for use the
+robot in practical situations.
+#  components
+1 micro controller
+
+2 Dc motor dropping
+
+3 Dc motor(porsche)
+
+4 IR sensors
+
+5 RF modules
+
+6 Decoders
+
+7 Relays
+
+8 Remote control
+
+9 Battery
+
+10 Camera
+
+[video for the model](https://www.youtube.com/watch?v=6WCSvenmQAg)
