@@ -149,9 +149,9 @@ consideration for the design of the gripper. The gripping mechanism can be appro
 another four-bar mechanism. This mechanism is to be attached to links 4 and 5 of the
 backbone. 
 
+![Image of wheeled rope walking robot](http://www.simpleimageresizer.com/_uploads/photos/2e106868/download_3.jpg)
 [Video of wheel mechanism based rope climbing robot](https://www.youtube.com/watch?v=z61yruDM2vg)
 
-![Image of the wheeled rope walking robot](http://www.simpleimageresizer.com/_uploads/photos/2e106868/download_3.jpg)
 # 5 Robo sloth-A rope climbing robot
 
 # Design of the robot
