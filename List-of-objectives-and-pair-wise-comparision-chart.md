@@ -7,13 +7,13 @@ There is a need of a smart machine which can move on rope and can carry some pay
 # Case Study
  Designers:
 
-1 Megha Somaradder
+1 Megha Somaradder(1059)
 
-2 Krutika Narayankar
+2 Krutika Narayankar(1047)
 
-3 Mohammed Mudassir
+3 Mohammed Mudassir(1036)
  
-4 Karthik Patil
+4 Karthik Patil(1006)
 
 #  Client: Mr Sanjeev Kavale
 Sl.no|Questions such as|Answers|Category
@@ -53,3 +53,14 @@ Speed|1|***|1|0|1|3
 Carry payload|1|1|***|1|1|4
 Cost effective|1|1|0|***|0|2
 Compact|1|0|0|1|***|2
+
+ # Rank of objectives in decreasing order of their importance
+1 Carrying payload
+
+2 Speed
+
+3 Cost effective
+
+4 Compact
+
+5 Safety
