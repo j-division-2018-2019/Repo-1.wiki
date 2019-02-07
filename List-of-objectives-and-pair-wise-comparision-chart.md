@@ -26,6 +26,7 @@ SL.no|Objectives
 4    |Carry payload
 5    |Cost effective
 6    |Compact
+
 # Pair-wise comparison chart
 Goals|Safety|Speed|User friendly|Carry payload|Cost effective|Compact|Score
 -|-|-|-|-|-|-|-
