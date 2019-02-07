@@ -6,12 +6,13 @@ There is a need of a smart machine which can move on rope and can carry some pay
 
 # Case Study
  Designers:
-  Megha Somaradder
 
-  Krutika Narayankar
- 
- Mohammed Mudassir
- 
- Karthik Patil
+           Megha Somaradder
 
-Client: Mr Sanjeev Kavale
+           Krutika Narayankar
+ 
+           Mohammed Mudassir
+ 
+           Karthik Patil
+
+Client:    Mr Sanjeev Kavale
