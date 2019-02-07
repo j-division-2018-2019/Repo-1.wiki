@@ -20,7 +20,7 @@ Sl.no|Questions such as|Answers|Category
 -|-|-|-
 1|What the robot should do?|It should be able to walk on rope and carry some payload|Function
 2|What is the load that the robot can carry?|It should can carry maximum load of 50g|constraint
-3|How much the robot can cost?|It should be cost effective|Constraint
+3|How much the robot can cost?|It should be cost effective|Objective
 4|Should the robot be wired or wireless?|It should be wireless|Objective
 5|what should be the dimensions of the robot?|It should have maximum of the volume 12x8x8 inch|constraint
 6|what should be the safety measures of the robot should be?|It should be safe as possible|objective   
