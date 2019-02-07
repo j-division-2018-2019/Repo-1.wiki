@@ -45,7 +45,7 @@ SL.no|Objectives
 6    |x
 
 # Pair-wise comparison chart
-Goals|x|Speed|Carry payload|Cost effective|Compact|Score
+Goals|x|Speed|Carry payload|Cost effective|x|Score
 -|-|-|-|-|-|-
 x|***|x|x|x|x|x
 Speed|x|***|1|0|x|3
