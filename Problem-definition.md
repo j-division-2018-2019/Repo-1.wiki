@@ -1,10 +1,13 @@
 # Problem definition version 1.1
-Design a safe robot that should walk as fast as possible and it should be cost effective.And the robot should be compact in size.
+Design a safe robot that should walk as fast as possible and it should be cost effective,And the robot should be compact in size.
 
 # list of the constraints
 1 Robot should carry maximum load of 50 grams
+
 2 Robot should have maximum volume of 12x8x8 cubic inches 
+
 3 The robot should be light weighted 
+
 4 The robot should easily walk on the rope
 
 
