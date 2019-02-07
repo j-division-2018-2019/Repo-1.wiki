@@ -2,19 +2,25 @@
 By Team no 1 of Section-J (EVEN SEMESTER)
 
 # UNDER THE GUIDANCE OF
-## MR SANJEEV KAVALE
+  MR SANJEEV KAVALE
 
-1)Need statement  "Rope walking robot"
+ # Need statement  
+  "Rope walking robot"
+# Team details
+**Team-1**
 
-2)Team: Batch no :J-1
+## Team Members
+slno|Name|Roll no
+-|-|-|
+1|KARTHIK C PATIL|1006
+2|MOHAMMED MUDASSIR SOUDAGAR|1036 
+3|KRUTIKA S NARAYANKAR|1047
+4|MEGHA SOMARADDER|1059
+ 
 
-3)Client: Mr Sanjeev Kavale
 
-## MEMBERS IN THE TEAM
-  MEGHA SOMARADDER
 
-  KRUTIKA S NARAYANKAR
+  
+  
 
-  MOHAMMED MUDASSIR SOUDAGAR
-
-  KARTHIK C PATIL
+  
