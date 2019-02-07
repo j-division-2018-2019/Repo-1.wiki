@@ -132,3 +132,32 @@ robot in practical situations.
 
 [video for the rope climbing robot with surveillance capability](https://www.youtube.com/watch?v=6WCSvenmQAg)
 
+# 4 Wheel mechanism based rope walking robot
+# Design of the robot
+The design of a rope climbing robot was an exercise in bio-mimicry, an attempt in copying
+the exact motion of a sloth bear while climbing. The advantages of bio-mimicry are well
+known, but the true justification is that since much of the proposed robotic behavior already
+has precise analogies in nature, it is reasonable to copy them for our applications. Biological
+systems, having evolved over millions of years, provide us proven and efficient solutions to
+problems of navigation, motion, sensing and searching. Such a design based on a biological
+organism, if perfected, would be much better than its conventional counterparts. The design
+which results from this exercise is quite robust, versatile and has many potential applications
+in industry.
+The design of the gripper is an essential part of the rope climbing robot. During the vertical
+climb, the gripper has to bear the entire weight of the robot and the payload. This, is the main
+consideration for the design of the gripper. The gripping mechanism can be approximated by
+another four-bar mechanism. This mechanism is to be attached to links 4 and 5 of the
+backbone. 
+
+[Video of wheel mechanism based rope climbing robot](https://www.youtube.com/watch?v=z61yruDM2vg)
+
+# 5 Robo sloth-A rope climbing robot
+
+# Design of the robot
+
+SLOTH is a robot that is used for rope climbing. Studying the anatomy and moving of a real biological sloth animal has inspired SLOTH's mechanical design and its climbing gaits. SLOTH robot is constructed by three small servos and is controlled through an SSC II serial servo controller. The maximum climbing speed of this 0,25Kgr and 20cm long robot is 60 meters per hour. SLOTH robot can be used as a telepresence robotic system by carrying a small video camera to offer "visual access" in places where access by human presence is difficult and dangerous (like earthquake affected buildings, poisonous and toxic gas trapped rooms etc).
+The robot's control software (Control Panel) has been developed in Visual Basic 6. The program's GUI includes eight buttons for the easy control of the robot. The "Port" button is used for the definition of the serial port and the "Mode" button is used to define if the robot will climb only one step at a time or it will climb continuously. The "Grab" and "Release" buttons are used for the preparation of the rope and the "Climb Up", "Climb Down" and "Stop Climb" buttons are used for the climbing.
+
+![Image for the robo sloth](http://www.simpleimageresizer.com/_uploads/photos/2e106868/download_2.jpg)
+
+[Video of Robo sloth rope walking robot](https://www.youtube.com/watch?v=rBT2Zo-PL0w)
