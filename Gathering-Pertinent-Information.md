@@ -130,5 +130,5 @@ robot in practical situations.
 
 10 Camera
 
-[video for the model rope climbing robot with surveillance capability](https://www.youtube.com/watch?v=6WCSvenmQAg)
+[video for the rope climbing robot with surveillance capability](https://www.youtube.com/watch?v=6WCSvenmQAg)
 
