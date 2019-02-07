@@ -8,7 +8,7 @@ Robotics is an exciting field in engineering and natural sciences. Robotics has 
  
 # Some existing solutions for our project
 # 1.Piston mechanism based robot
-The conceptual design of the robot, which is based on a box-shaped compartment. Fig. 1 shows the main
+The conceptual design of the robot, which is based on a box-shaped compartment. fig 1 shows the main
 parts of the robot that performed piston mechanism. Unlike most of other robots’ structures for which the bases were made
 from metals’ frames, this rope climbing robot’s base frame is a box-shaped compartment made from perspex. Other
 components and links are attached around the compartment to stabilize and lower its center of gravity to reduce the risk of
@@ -40,7 +40,7 @@ with the help from the 2 clampers, the linear motion will be used to climb the r
 
 8 LEDs
 
-![image of the model](http://www.simpleimageresizer.com/_uploads/photos/adf0d420/Rear-view-of-the-proposed-model.jpg)
+![Fig 1](http://www.simpleimageresizer.com/_uploads/photos/adf0d420/Rear-view-of-the-proposed-model.jpg)
 
 [video for the model](https://www.youtube.com/watch?v=m5gP6hXR28I)
 
@@ -63,7 +63,7 @@ It is a robot which can climb a rope.The idea was to reach ceiling but stop a fe
 
 [video for the model](https://www.youtube.com/watch?v=pgtKwCLNf2Y)
 
-# # 3 Rope climbing robot with surveillance capability
+# 3 Rope climbing robot with surveillance capability
 
 # Design of the Proposed Rope Climbing Robot 
 
@@ -131,3 +131,4 @@ robot in practical situations.
 10 Camera
 
 [video for the model](https://www.youtube.com/watch?v=6WCSvenmQAg)
+
