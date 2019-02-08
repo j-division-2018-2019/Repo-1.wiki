@@ -24,7 +24,7 @@ Sl.no|Questions such as|Category
 5|what should be the dimensions of the robot?|constraint   
 6|What is the maximum weight of the robot?|Constraint
 7|What should be the speed of the robot?|Objective
-
+8|Whether the robot should be wired or wireless|objective 
 # Information through basic survey
 
 Sl.no|Observations and from Lit survey|Requirements
