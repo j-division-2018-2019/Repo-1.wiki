@@ -40,6 +40,8 @@ with the help from the 2 clampers, the linear motion will be used to climb the r
 
 8 LED's
 
+Fig 1
+
 ![Fig 1](http://www.simpleimageresizer.com/_uploads/photos/adf0d420/Rear-view-of-the-proposed-model.jpg)
 
 [video for the piston based mechanism based robot](https://www.youtube.com/watch?v=m5gP6hXR28I)
@@ -67,20 +69,6 @@ It is a robot which can climb a rope.The idea was to reach ceiling but stop a fe
 
 # Design of the Proposed Rope Climbing Robot 
 
-In all rope climbing robots two aspects are important,
-grip on the rope and smoothness while movement.
-These two characteristics are important to carry a
-weight with a robot and easily to maintain an overall
-stability of the robot. The designed robot is planned to
-climb ropes vertically and horizontally and can be
-manually controlled through a wireless transceiver
-regardless of the nature of the rope or characteristics
-such as size of the rope, whether the rope vertical or
-horizontal directional and whether the rope is having
-some obstacles like knots or bend at some points on the
-rope. The robot is planned to have, the design is simple
-as possible and overall cost is minimized for use the
-robot in practical situations.
 In all rope climbing robots two aspects are important,
 grip on the rope and smoothness while movement.
 These two characteristics are important to carry a
@@ -162,3 +150,20 @@ The robot's control software (Control Panel) has been developed in Visual Basic 
 ![Image for the robo sloth](http://www.simpleimageresizer.com/_uploads/photos/2e106868/download_2.jpg)
 
 [Video of Robo sloth rope walking robot](https://www.youtube.com/watch?v=rBT2Zo-PL0w)
+
+# References
+[1] http://www.simpleimageresizer.com/_uploads/photos/adf0d420/Rear-view-of-the-proposed-model.jpg
+
+[2] https://www.youtube.com/watch?v=m5gP6hXR28I
+
+[3] https://www.youtube.com/watch?v=pgtKwCLNf2Y
+
+[4] https://www.youtube.com/watch?v=6WCSvenmQAg
+
+[5]http://www.simpleimageresizer.com/_uploads/photos/2e106868/download_3.jpg
+
+[6]https://www.youtube.com/watch?v=z61yruDM2vg
+
+[7]http://www.simpleimageresizer.com/_uploads/photos/2e106868/download_2.jpg
+
+[8] https://www.youtube.com/watch?v=rBT2Zo-PL0w
