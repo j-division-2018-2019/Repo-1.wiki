@@ -21,10 +21,9 @@ Sl.no|Questions such as|Category
 2|What is the load that the robot can carry|constraint
 3|How much the robot can cost?|Objective
 4|Should the robot be wired or wireless?|Objective
-5|what should be the dimensions of the robot?|constraint
-6|x|objective   
-7|What is the maximum weight of the robot?|Constraint
-8|What should be the speed of the robot?|Objective
+5|what should be the dimensions of the robot?|constraint   
+6|What is the maximum weight of the robot?|Constraint
+7|What should be the speed of the robot?|Objective
 
 # Information through basic survey
 
@@ -38,20 +37,16 @@ Sl.no|Observations and from Lit survey|Requirements
 # List of objectives
 SL.no|Objectives
 -|-
-1    |x
-2    |Speed
-4    |Carry payload
-5    |Cost effective
-6    |x
+1    |Speed
+2    |Carry payload
+3    |Cost effective
 
 # Pair-wise comparison chart
-Goals|x|Speed|Carry payload|Cost effective|x|Score
--|-|-|-|-|-|-
-x|***|x|x|x|x|x
-Speed|x|***|1|0|x|3
-Carry payload|x|1|***|1|x|4
-Cost effective|x|1|0|***|x|2
-x|x|x|x|x|***|x
+Goals|Speed|Carry payload|Cost effective|Score
+-|-|-|-|-
+Speed|***|1|0|1
+Carry payload|1|***|1|2
+Cost effective|0|1|***|1
 
  # Rank of objectives in decreasing order of their importance
 1 Carrying payload
@@ -60,12 +55,8 @@ x|x|x|x|x|***|x
 
 3 Cost effective
 
-4 x
-
-5 x
-
 # Problem definition version 1.1(The Objectives)
-Design a safe robot that should walk as fast as possible and it should be cost effective,And the robot should be in compact in size.
+Design a robot that should walk as fast as possible and it should be cost effective.
 
 # list of the constraints
 1 Robot should carry maximum load of 50 grams
@@ -77,10 +68,10 @@ Design a safe robot that should walk as fast as possible and it should be cost e
 4 The robot should easily walk on the rope
 
 # Problem definition version 1.2(The constraints)
-Design a safe robot that should walk as fast as possible and it should be cost effective,And the robot should be compact in size.The robot should carry maximum load of 50 gram and maximum volume of 12x8x8 cubic inches.The robot should be light weighted and should easily walk on the rope.
+Design a safe robot that should walk as fast as possible and it should be cost effective.The robot should carry maximum load of 50 gram and maximum volume of 12x8x8 cubic inches.The robot should be light weighted and should easily walk on the rope.
 
 # Problem definition version 1.3(Functions)
-Design a safe robot that should walk as fast as possible and it should be cost effective,And the robot should be compact in size.The robot should carry maximum load of 50 gram and maximum volume of 12x8x8 cubic inches.The robot should be light weighted and should easily walk on the rope.
+Design a robot that should walk as fast as possible and it should be cost effective.The robot should carry maximum load of 50 gram and maximum volume of 12x8x8 cubic inches.The robot should be light weighted and should easily walk on the rope.
 The robot should be able to walk on the rope easily and carry some payload
 
 
