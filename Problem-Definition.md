@@ -14,7 +14,7 @@ There is a need of a smart machine which can move on rope and can carry some pay
  
 4 Karthik Patil(1006)
 
-#  Client: Mr Sanjeev Kavale
+#  Client:Mr Sanjeev Kavale
 Sl.no|Questions such as|Answers|Category
 -|-|-|-
 1|What the robot should do?|The robot should be able to walk on the rope and carry some payload|Function
@@ -47,7 +47,7 @@ SL.no|Objectives
 4    |Light Weight
 
 # Pair-wise comparison chart
-Goals|Safety|Speed|Cost effective|weight|Score
+Goals|Safety|Speed|Cost effective|Light weight|Score
 -|-|-|-|-|-
 Safety|***|1|1|1|3
 Speed|0|***|1|0|1
