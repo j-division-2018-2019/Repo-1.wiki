@@ -44,7 +44,7 @@ SL.no|Objectives
 1    |Safety
 2    |Speed
 3    |Cost effective
-4    |Weight
+4    |Light Weight
 
 # Pair-wise comparison chart
 Goals|Safety|Speed|Cost effective|weight|Score
@@ -52,7 +52,7 @@ Goals|Safety|Speed|Cost effective|weight|Score
 Safety|***|1|1|1|3
 Speed|0|***|1|0|1
 Cost effective|0|0|***|1|0|2
-Weight|0|1|0|***|1
+light Weight|0|1|0|***|1
  # Rank of objectives in decreasing order of their importance
 
 1 Safety
@@ -61,7 +61,7 @@ Weight|0|1|0|***|1
 
 3 speed
 
-4 Weight
+4 Light Weight
 
 # Problem definition version 1.1(The Objectives)
 Design a safe rope walking robot that should be cost effective.The robot should move as fast as possible and should be light weighted
