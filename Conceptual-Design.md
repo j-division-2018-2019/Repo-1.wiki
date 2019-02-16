@@ -3,4 +3,4 @@
 
 
 # Glass box Representation
-![white box](https://user-images.githubusercontent.com/47033518/52896638-bf207c00-31f0-11e9-93ad-e5ce36d34819.JPG)
+![glass box](https://user-images.githubusercontent.com/47033518/52896718-70271680-31f1-11e9-8668-097aa8326ae2.JPG)
