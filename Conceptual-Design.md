@@ -4,3 +4,14 @@
 
 # Glass box Representation
 ![glass box](https://user-images.githubusercontent.com/47033518/52896718-70271680-31f1-11e9-8668-097aa8326ae2.JPG)
+
+# Morphological chart
+Sl. No|Functions|Mean 1|Mean 2|Mean 3|Mean 4
+-|-|-|-|-|-
+1|Power Input|Batteries|Adapters|Solar Panel|UPs 
+2|Sensing|Ultrasonic sensor|IR sensor|Sound sensor|Photo electric sensors
+3|Accepting the Signal|Bluetooth|Wi-fi|RF Module|Arduino
+4|Picking and unpicking	Robotic|gripper|Hook|Vertical platforms	
+5|Controlling|Laptop|Mobile|Tablet|Remote
+6|Mechanisms|Four bar mechanism|Wheel mechanism|Piston mechanism|
+7|Indication after the cargo is picked|LEDs|Beep Sound|LCD|Vibrate
