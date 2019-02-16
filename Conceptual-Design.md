@@ -3,7 +3,8 @@
 
 
 # Glass box Representation
-![glass box](https://user-images.githubusercontent.com/47033518/52896718-70271680-31f1-11e9-8668-097aa8326ae2.JPG)
+![conceptual desgin](https://user-images.githubusercontent.com/47033518/52898736-9c4d9200-3207-11e9-80e8-41b7317962a2.JPG)
+
 
 # Morphological chart
 Sl. No|Functions|Mean 1|Mean 2|Mean 3|Mean 4
