@@ -1,13 +1,13 @@
 # User Interactions
-User actions|System Behaveiour 
+User actions|System Behavior 
 -|-|
-Plugs the adapter|Receives the signal|
+Plugs the adapter or Battery|Receives the signal|
 -----|cheacks the status|
 -----|Turns the system on|
 -----|Ask the user to attach the payload|
 User Attaches the payload|verifies the payload|
 -----|Acepts the payload|
------|locks the saftey lock of the payload
+-----|locks the safety lock of the payload
 -----|Sends the notification|
 -----|Ask the user how much distances to be coverd|
 User inputs distance|Accepts the input|
@@ -16,7 +16,7 @@ User inputs distance|Accepts the input|
 -----|Ask the payload status|
 user inputs the payload status|Verifies the input|
 -----|Accepts the input|
------|Removes the saftey lock of the payload|
+-----|Removes the safety lock of the payload|
 -----|Places the payload at desired location|
 -----|Sends the notification|
 -----|Switches off the system|
