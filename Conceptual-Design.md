@@ -1,9 +1,34 @@
+# User Interactions
+User actions|System Behaveiour 
+-|-|
+Plugs the adapter|Receives the signal|
+-----|cheacks the status|
+-----|Truns the system on|
+-----|Ask the user to attach the payload|
+User Attaches the payload|verifies the payload|
+-----|Acepts the payload|
+-----|locks the saftey lock of the payload
+-----|Sends the notification|
+-----|Ask the user how much distances to be coverd|
+User inputs distance|Accepts the input|
+-----|Takes the payload to the desired location|
+-----|Sends the notification|
+-----|Ask the payload status|
+user inputs the payload status|Verifies the input|
+-----|Accepts the input|
+-----|Removes the saftey lock of the payload|
+-----|Places the payload at desired location|
+-----|Sends the notification|
+-----|Switches off|
+
+
 # Black box Representation
 ![expo_2](https://user-images.githubusercontent.com/47033518/52895650-84fcad80-31e3-11e9-8a49-d5ce7fa14b1a.JPG)
 
 
 # Glass box Representation
 ![conceptual desgin](https://user-images.githubusercontent.com/47033518/52898736-9c4d9200-3207-11e9-80e8-41b7317962a2.JPG)
+
 
 
 # Morphological chart
