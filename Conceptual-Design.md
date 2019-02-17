@@ -3,7 +3,7 @@ User actions|System Behaveiour
 -|-|
 Plugs the adapter|Receives the signal|
 -----|cheacks the status|
------|Truns the system on|
+-----|Turns the system on|
 -----|Ask the user to attach the payload|
 User Attaches the payload|verifies the payload|
 -----|Acepts the payload|
@@ -19,7 +19,7 @@ user inputs the payload status|Verifies the input|
 -----|Removes the saftey lock of the payload|
 -----|Places the payload at desired location|
 -----|Sends the notification|
------|Switches off|
+-----|Switches off the system|
 
 
 # Black box Representation
