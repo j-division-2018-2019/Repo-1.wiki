@@ -2,10 +2,10 @@
 User actions|System Behavior 
 -|-|
 Plugs the adapter or Battery|checks the status|
------|Sends the signal|
-User inputs the signal to switch on or off|Recives the signal|
------| verify the signal| 
------|Turns the system on|
+-----|Turns on the system|
+-----|Receives the signal|
+User inputs the signal|Recives the signal|
+-----| verifies the signal| 
 -----|Send notification to attach the payload|
 User Attaches the payload|Accepts the payload|
 -----|verifies the payload|
