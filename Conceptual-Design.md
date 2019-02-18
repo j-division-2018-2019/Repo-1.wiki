@@ -5,18 +5,14 @@ Plugs the adapter or Battery|Receives the signal|
 -----|cheacks the status|
 -----|Turns the system on|
 -----|Ask the user to attach the payload|
-User Attaches the payload|verifies the payload|
------|Acepts the payload|
------|locks the safety lock of the payload
------|Sends the notification|
------|Ask the user how much distances to be coverd|
-User inputs distance|Accepts the input|
+User Attaches the payload|Accepts the payload|
+-----|verifies the payload|
+-----|If the payload is greater then 50 grams ask the user to add correct payload through notifications|
 -----|Takes the payload to the desired location|
 -----|Sends the notification|
------|Ask the payload status|
-user inputs the payload status|Verifies the input|
------|Accepts the input|
------|Removes the safety lock of the payload|
+-----|Ask the payload status to the user|
+user inputs the payload status|Accepts the input|
+-----|Verifies the input|
 -----|Places the payload at desired location|
 -----|Sends the notification|
 -----|Switches off the system|
