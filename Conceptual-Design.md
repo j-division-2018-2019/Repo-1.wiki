@@ -2,7 +2,7 @@
 User actions|System Behavior 
 -|-|
 Plugs the adapter or Battery|Receives the signal|
------|cheacks the status|
+-----|checks the status|
 -----|Turns the system on|
 -----|Ask the user to attach the payload|
 User Attaches the payload|Accepts the payload|
@@ -27,7 +27,8 @@ user inputs the payload status|Accepts the input|
 
 
 # Glass box Representation
-![conceptual desgin](https://user-images.githubusercontent.com/47033518/52898736-9c4d9200-3207-11e9-80e8-41b7317962a2.JPG)
+![g box](https://user-images.githubusercontent.com/47033518/52960934-da8db180-33bf-11e9-9229-2fb451b39c13.JPG)
+
 
 
 
