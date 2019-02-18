@@ -2,7 +2,7 @@
 >" Rope Walking Robot" 
  
 # Description of the Need statement
-There is a need of a smart machine which can move on rope and can carry some payload.
+There is a need for a smart machine which can move on the rope and can carry some payload.
 
 #  Designers:
 
@@ -14,7 +14,7 @@ There is a need of a smart machine which can move on rope and can carry some pay
  
 4 Karthik Patil(1006)
 
-#  Client:Mr Sanjeev Kavale
+#  Client: Mr Sanjeev Kavale
 Sl.no|Questions such as|Answers|Category
 -|-|-|-
 1|What the robot should do?|The robot should be able to walk on the rope and carry some payload|Function
@@ -32,14 +32,7 @@ Sl.no|Questions such as|Answers|Category
 13|What kind of payload the robot should carry?|The robot should carry the payload which should be in cover|Function
 14|What should be the length of the robot on which robot has to walk?|The length should be 1 meter|constraint
 15|What is the period for completing this project?|The project should be completed within 3 months|Constraint 
-# Information through basic survey
 
-Sl.no|Observations and from Lit survey|Requirements
--|-|-
-1|purpose of the robot|It should carry the payload and walk on the rope
-2|Price of the robot|Robot should not cost more than 4000 Rs
-3|The path cycle of the robot|The robot should reverse after every half cycle
-4|Obstacles in the path of robot|The robot should detect obstacles in its path
 # List of objectives
 SL.no|Objectives
 -|-
@@ -66,7 +59,7 @@ light Weight|0|1|0|***|1
 4 Light Weight
 
 # Problem definition version 1.1(The Objectives)
-Design a safe rope walking robot that should be cost effective.The robot should move as fast as possible and should be light weighted
+Design a safe rope walking robot that should be cost-effective. The robot should move as fast as possible and should be light weighted
 
 # list of the constraints
 1 Robot should carry maximum load of 50 grams
