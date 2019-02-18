@@ -1,19 +1,19 @@
 # User Interactions
 User actions|System Behavior 
 -|-|
-Plugs the adapter or Battery|Receives the signal|
------|checks the status|
+Plugs the adapter or Battery|checks the status|
+-----|Sends the signal|
+User inputs the signal to switch on or off|Recives the signal|
+-----| verify the signal| 
 -----|Turns the system on|
------|Ask the user to attach the payload|
+-----|Send notification to attach the payload|
 User Attaches the payload|Accepts the payload|
 -----|verifies the payload|
------|If the payload is greater then 50 grams ask the user to add correct payload through notifications|
 -----|Takes the payload to the desired location|
 -----|Sends the notification|
------|Ask the payload status to the user|
-user inputs the payload status|Accepts the input|
+-----|Ask the user to pick or unpick the payload|
+The user inputs the payload to unpick  |Accepts the input|
 -----|Verifies the input|
------|Places the payload at desired location|
 -----|Sends the notification|
 -----|Switches off the system|
 
