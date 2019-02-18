@@ -3,7 +3,6 @@ User actions|System Behavior
 -|-|
 Plugs the adapter or Battery|checks the status|
 -----|Turns on the system|
------|Receives the signal|
 User inputs the signal|Recives the signal|
 -----| verifies the signal| 
 -----|Send notification to attach the payload|
@@ -12,7 +11,7 @@ User Attaches the payload|Accepts the payload|
 -----|Takes the payload to the desired location|
 -----|Sends the notification|
 -----|Ask the user to pick or unpick the payload|
-The user inputs the payload to unpick  |Accepts the input|
+The user inputs the command to unpick|Accepts the input|
 -----|Verifies the input|
 -----|Sends the notification|
 -----|Switches off the system|
