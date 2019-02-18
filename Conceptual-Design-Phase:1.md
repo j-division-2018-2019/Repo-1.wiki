@@ -19,7 +19,8 @@ user inputs the payload status|Accepts the input|
 
 
 # Black box Representation
-![expo_2](https://user-images.githubusercontent.com/47033518/52895650-84fcad80-31e3-11e9-8a49-d5ce7fa14b1a.JPG)
+![capture 10](https://user-images.githubusercontent.com/47033518/52967169-3dd31000-33cf-11e9-877f-40612aa92312.JPG)
+
 
 # Tree function representation
 ![ft](https://user-images.githubusercontent.com/47033518/52961167-525bdc00-33c0-11e9-99f9-e66b79cdb455.JPG)
