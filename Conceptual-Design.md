@@ -9,7 +9,7 @@ Design a safe rope walking robot that should be cost-effective. The robot should
 
 3 The robot should notify the user when no load is placed
 
-4 The robot should carry the payload which should be in co
+4 The robot should carry the payload which should be in cover
 
 
 
