@@ -1,6 +1,6 @@
  
  # Problem Definition
-Design a safe rope walking robot that should be cost-effective. The robot should move as fast as possible and should be light weighted. The robot should carry a maximum payload of 50 grams and The maximum volume of the robot should 12x8x8 cubic inches. The robot should be wireless and pick the object by itself and carry it and walk on the rope. The robot should notify the user when no load is placed and carry a payload in the cover. The length of the rope on which the robot should walk is 1 meter and The project should be completed within 3 months
+Design a safe rope walking robot that should be cost-effective. The robot should move as fast as possible and should be light weighted. The robot should carry a maximum payload of 50 grams and The maximum volume of the robot should 12x8x8 cubic inches and The project should be completed within 3 months. The robot should be wireless and pick the object by itself and carry it and walk on the rope. The robot should notify the user when no load is placed and carry a payload in the cover. 
 
 # Main functions
 1 The robot should be able to walk on the rope and carry some payload
