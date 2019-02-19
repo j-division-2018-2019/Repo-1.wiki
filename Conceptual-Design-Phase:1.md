@@ -1,3 +1,18 @@
+ 
+ # Problem Definition
+Design a safe rope walking robot that should be cost-effective. The robot should move as fast as possible and should be light weighted. The robot should carry a maximum payload of 50 grams and The maximum volume of the robot should 12x8x8 cubic inches. The robot should be wireless and pick the object by itself and carry it and walk on the rope. The robot should notify the user when no load is placed and carry a payload in the cover. The length of the rope on which the robot should walk is 1 meter and The project should be completed within 3 months
+
+# Main functions
+1 The robot should be able to walk on the rope and carry some payload
+
+2 The robot should pick the object by itself and carry it and walk on the rope
+
+3 The robot should notify the user when no load is placed
+
+4 The robot should carry the payload which should be in co
+
+
+
 # User Interactions
 User actions|System Behavior 
 -|-|
@@ -22,13 +37,14 @@ The user inputs the command to unpick|Accepts the input|
 
 
 # Tree function representation
-![ft](https://user-images.githubusercontent.com/47033518/52961167-525bdc00-33c0-11e9-99f9-e66b79cdb455.JPG)
+![wheel mechanism](https://user-images.githubusercontent.com/47033518/52985255-0721e780-3419-11e9-96ec-d34c23d988f7.JPG)
 
 
 
 
 # Glass box Representation
-![g box](https://user-images.githubusercontent.com/47033518/52960934-da8db180-33bf-11e9-9229-2fb451b39c13.JPG)
+![team_1_g](https://user-images.githubusercontent.com/47033518/52985376-93340f00-3419-11e9-825e-ce9586298295.JPG)
+
 
 
 
@@ -43,3 +59,6 @@ Sl. No|Functions|Mean 1|Mean 2|Mean 3|Mean 4
 5|Controlling|Laptop|Mobile|Tablet|Remote
 6|Mechanisms|Four bar mechanism|Wheel mechanism|Piston mechanism|
 7|Indication after the payload is picked|LED's|Beep Sound|LCD|Vibrate
+
+
+
