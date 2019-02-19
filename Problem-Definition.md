@@ -66,12 +66,10 @@ Design a safe rope walking robot that should be cost-effective. The robot should
 
 2 Robot should have maximum volume of 12x8x8 cubic inches 
 
-3 The length should be 1 meter
-
-4 The project should be completed within 3 months
+3 The project should be completed within 3 months
 
 # Problem definition version 1.2(The constraints)
-Design a safe rope walking robot that should be cost effective.The robot should move as fast as possible and should be light weighted.The robot should carry maximum payload of 50 grams and The maximum volume of robot should 12x8x8 cubic inches.The leghth of the rope on which the robot should walk is 1 meter and The project should be completed within 3 months
+Design a safe rope walking robot that should be cost effective.The robot should move as fast as possible and should be light weighted.The robot should carry maximum payload of 50 grams and The maximum volume of robot should 12x8x8 cubic inches.The project should be completed within 3 months
 
 # List of functions
 
@@ -86,4 +84,4 @@ Design a safe rope walking robot that should be cost effective.The robot should 
 5 The robot should carry the payload which should be in cover
 
 # Problem definition version 1.3(Functions)
-Design a safe rope walking robot that should be cost effective.The robot should move as fast as possible and should be light weighted.The robot should carry maximum payload of 50 grams and The maximum volume of robot should 12x8x8 cubic inches.The robot should be wireless and pick the object by itself and carry it and walk on the rope.The robot should notify the user when no load is placed and carry payload in the cover.The leghth of the rope on which the robot should walk is 1 meter and The project should be completed within 3 months
+Design a safe rope walking robot that should be cost effective.The robot should move as fast as possible and should be light weighted.The robot should carry maximum payload of 50 grams and The maximum volume of robot should 12x8x8 cubic inches and The project should be completed within 3 months.The robot should be wireless and pick the object by itself and carry it and walk on the rope.The robot should notify the user when no load is placed and carry payload in the cover.
