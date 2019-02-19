@@ -5,7 +5,7 @@ Design a safe rope walking robot that should be cost-effective. The robot should
 # Main functions
 1 The robot should be able to walk on the rope and carry some payload
 
-2 The robot should pick the object by itself and carry it and walk on the rope
+2 The robot should pick the payload and carry it and walk on the rope
 
 3 The robot should notify the user when no load is placed
 
