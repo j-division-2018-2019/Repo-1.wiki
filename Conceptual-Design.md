@@ -36,7 +36,7 @@ The user inputs the command to unpick|Accepts the input|
 ![capture 10](https://user-images.githubusercontent.com/47033518/52967169-3dd31000-33cf-11e9-877f-40612aa92312.JPG)
 
 
-# Tree function representation
+# Function tree representation
 ![wheel mechanism](https://user-images.githubusercontent.com/47033518/52985255-0721e780-3419-11e9-96ec-d34c23d988f7.JPG)
 
 
