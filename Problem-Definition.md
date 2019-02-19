@@ -77,11 +77,11 @@ Design a safe rope walking robot that should be cost effective.The robot should 
 
 2 The robot should be wireless
 
-3 The robot should pick the object by itself and carry it and walk on the rope
+3 The robot should carry payload and walk on the rope
 
 4 The robot should notify the user when no load is placed
 
 5 The robot should carry the payload which should be in cover
 
 # Problem definition version 1.3(Functions)
-Design a safe rope walking robot that should be cost effective.The robot should move as fast as possible and should be light weighted.The robot should carry maximum payload of 50 grams and The maximum volume of robot should 12x8x8 cubic inches and The project should be completed within 3 months.The robot should be wireless and pick the object by itself and carry it and walk on the rope.The robot should notify the user when no load is placed and carry payload in the cover.
+Design a safe rope walking robot that should be cost effective.The robot should move as fast as possible and should be light weighted.The robot should carry maximum payload of 50 grams and The maximum volume of robot should 12x8x8 cubic inches and The project should be completed within 3 months.The robot should be wireless and pick the payload and carry it and walk on the rope.The robot should notify the user when no load is placed and carry payload in the cover.
