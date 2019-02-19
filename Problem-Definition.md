@@ -30,8 +30,7 @@ Sl.no|Questions such as|Answers|Category
 11|On what kind of the rope the robot should walk?|The rope should be tight enough to hold the robot|Objective
 12|What do you want the robot to do after completing the task?|The robot should notify|Objective
 13|What kind of payload the robot should carry?|The robot should carry the payload which should be in cover|Function
-14|What should be the length of the robot on which robot has to walk?|The length should be 1 meter|constraint
-15|What is the period for completing this project?|The project should be completed within 3 months|Constraint 
+14|What is the period for completing this project?|The project should be completed within 3 months|Constraint 
 
 # List of objectives
 SL.no|Objectives
