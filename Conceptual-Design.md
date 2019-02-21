@@ -43,7 +43,8 @@ The user inputs the command to unpick|Accepts the input|
 
 
 # Glass box Representation
-![capture](https://user-images.githubusercontent.com/47033518/53187675-addcd280-3629-11e9-84a8-b29d2a07d750.JPG)
+![01](https://user-images.githubusercontent.com/47033518/53190091-de733b00-362e-11e9-9562-f6819b0966de.JPG)
+
 
 
 
