@@ -26,8 +26,8 @@ Safety|8|+|++|DATUM|-
 Cost effective|6|-|0|DATUM|+
 speed|4|0|-|DATUM|-
 Light Weight|3|+|+|DATUM|0
-+Score||11|19|0|9
--Score||6|4|0|12
++Score||11|19||9
+-Score||6|4||12
 Total||5|15|0|3
 
 # The best selected concept is design idea 2
