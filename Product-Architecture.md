@@ -1,4 +1,4 @@
-# Below are the Identified and Prioritized objectives for Rope Walking robot
+# Below are the Identified and Prioritized objectives for the Rope Walking robot
 
 1 Safety
 
@@ -16,6 +16,7 @@ Safety|8|
 Cost effective|6
 speed|4
 Light Weight|3
+
 
 ## PUGH CHART
 
