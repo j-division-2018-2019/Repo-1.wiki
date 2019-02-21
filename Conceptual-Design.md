@@ -37,13 +37,14 @@ The user inputs the command to unpick|Accepts the input|
 
 
 # Function tree representation
-![wheel mechanism](https://user-images.githubusercontent.com/47033518/52985255-0721e780-3419-11e9-96ec-d34c23d988f7.JPG)
+![capture 100](https://user-images.githubusercontent.com/47033518/53188572-b3d3b300-362b-11e9-833d-8d69cf48c7d2.JPG)
 
 
 
 
 # Glass box Representation
-![capture](https://user-images.githubusercontent.com/47033518/53171119-e53a8780-3607-11e9-9916-fb3bf4b3bb01.JPG)
+![capture](https://user-images.githubusercontent.com/47033518/53187675-addcd280-3629-11e9-84a8-b29d2a07d750.JPG)
+
 
 
 
