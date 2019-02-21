@@ -33,7 +33,7 @@ The user inputs the command to unpick|Accepts the input|
 
 
 # Black box Representation
-![capture 10](https://user-images.githubusercontent.com/47033518/52967169-3dd31000-33cf-11e9-877f-40612aa92312.JPG)
+![capture 1](https://user-images.githubusercontent.com/47033518/53170947-634a5e80-3607-11e9-8fad-992c413b5eee.JPG)
 
 
 # Function tree representation
@@ -43,8 +43,7 @@ The user inputs the command to unpick|Accepts the input|
 
 
 # Glass box Representation
-![team_1_g](https://user-images.githubusercontent.com/47033518/52985376-93340f00-3419-11e9-825e-ce9586298295.JPG)
-
+![capture](https://user-images.githubusercontent.com/47033518/53171119-e53a8780-3607-11e9-9916-fb3bf4b3bb01.JPG)
 
 
 
