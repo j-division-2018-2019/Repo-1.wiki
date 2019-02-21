@@ -60,5 +60,11 @@ Sl. No|Functions|Mean 1|Mean 2|Mean 3|Mean 4
 6|Mechanisms|Four bar mechanism|Wheel mechanism|Piston mechanism|
 7|Indication after the payload is picked|LED's|Beep Sound|LCD|Vibrate
 
+# Conceptual Designs
+# Design idea 1:
 
+# Design idea 2:
 
+# Design idea 3:
+
+# Design idea 4:
