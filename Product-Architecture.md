@@ -8,7 +8,7 @@
 
 4 Light Weight
 
-# Weightage for prioritized objectives
+# Weightage for Prioritized objectives
 
 Objectives|Weightage
 -|-
@@ -18,7 +18,7 @@ speed|4
 Light Weight|3
 
 
-## PUGH CHART
+### PUGH Chart
 
 OBJECTIVES|WEIGHTAGE|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4
 -|-|-|-|-|-
