@@ -48,7 +48,7 @@ Design Idea No|Objective|score given|Justification
 ||Cost effective|0||
 ||Speed|0||
 ||Light weight|0||
-4|Safety|-8|The wheel mechanism is safe compared to wheel+2 barred mechanism due to its low speed
-||Cost effective|6|cost of rope walking robot with wheel+2 barred mechanism  mechanism is reasonable compared to Wheel mechanism
-||Speed|-4|The wheel mechanism has much higher speed than wheel+2 barred mechanism
-||Light weight|0|wheel+2 barred mechanism based robot has  weight comparable to than wheel mechanism based robot
+4|Safety|-8|The wheel mechanism is safe compared to wheel+2 bar mechanism due to its low speed
+||Cost effective|6|cost of rope walking robot with wheel+2 bar mechanism  mechanism is reasonable compared to Wheel mechanism
+||Speed|-4|The wheel mechanism has much higher speed than wheel+2 bar mechanism
+||Light weight|0|wheel+2 bar mechanism based robot has  weight comparable to than wheel mechanism based robot
