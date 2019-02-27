@@ -44,10 +44,10 @@ Design Idea No|Objective|score given|Justification
 ||Cost effective|0|cost of rope walking robot with four bar mechanism is comparable to Wheel mechanism
 ||Speed|-4|The wheel mechanism has much higher speed than four bar mechanism
 ||Light weight|3|Four barred robot has light weight than wheel mechanism based robot
-3|Safety|0||
-||Cost effective|0||
-||Speed|0||
-||Light weight|0||
+3|Safety|DATUM||
+||Cost effective|DATUM||
+||Speed|DATUM||
+||Light weight|DATUM||
 4|Safety|-8|The wheel mechanism is safe compared to wheel and two bar mechanism due to its low speed
 ||Cost effective|6|cost of rope walking robot with wheel and two bar mechanism  mechanism is reasonable compared to Wheel mechanism
 ||Speed|-4|The wheel mechanism has much higher speed than wheel and two bar mechanism
