@@ -52,3 +52,64 @@ Design Idea No|Objective|score given|Justification
 ||Cost effective|6|cost of rope walking robot with wheel and two bar mechanism  mechanism is reasonable compared to Wheel mechanism
 ||Speed|-4|The wheel mechanism has much higher speed than wheel and two bar mechanism
 ||Light weight|0|wheel and two bar mechanism based robot has  weight comparable to than wheel mechanism based robot
+
+# Identified sub system 
+Slno|Sub system|
+-|-| 
+1| |
+2| |
+3| |
+4| |
+
+# Interaction Details 
+
+### Sub system:1
+
+Type of interactions|Sub system 2|sub system 3|sub system 4|
+-|-|-|-|
+Energy Interaction| | | |
+Data Interaction| | | |
+Material Interaction| | | |
+Spatial Interaction| | | |
+
+# Explanations  
+
+
+
+
+
+
+ ### sub system:2
+Type of interactions|Sub system 1|sub system 3|sub system 4|
+-|-|-|-|
+Energy Interaction| | | |
+Data Interaction| | | |
+Material Interaction| | | |
+Spatial Interaction| | | |
+
+### Explanations
+
+
+ ### sub system:3
+Type of interactions|Sub system 1|sub system 2|sub system 4|
+-|-|-|-|
+Energy Interaction| | | |
+Data Interaction| | | |
+Material Interaction| | | |
+Spatial Interaction| | | |
+
+### Explanations
+
+ ### sub system:4
+Type of interactions|Sub system 1|sub system 2|sub system 3|
+-|-|-|-|
+Energy Interaction| | | |
+Data Interaction| | | |
+Material Interaction| | | |
+Spatial Interaction| | | |
+
+### Explanations
+
+
+
+
