@@ -31,3 +31,24 @@ Light Weight|3|+|+|DATUM|0
 Total||5|15|0|3
 
 # The best selected concept is design idea 2
+
+# Justifications
+
+Design Idea No|Objective|score given|Justification
+-|-|-|-
+1|Safety|8|The wheel mechanism is not safe compared to Sliding mechanism as it has high weight
+||Cost effective|-6|rope walking robot with Sliding mechanism is much costlier than Wheel mechanism
+||Speed|0|Both the wheel and sliding mechanism are of comparable speed
+||Light weight|3|Sliding robot has light weight than wheel mechanism
+2|Safety|16|The wheel mechanism is not safe compared to four bar mechanism due to its high speed
+||Cost effective|0|cost of rope walking robot with four bar mechanism is comparable to Wheel mechanism
+||Speed|-4|The wheel mechanism has much higher speed than four bar mechanism
+||Light weight|3|Four barred robot has light weight than wheel mechanism based robot
+3|Safety|0||
+||Cost effective|0||
+||Speed|0||
+||Light weight|0||
+4|Safety|-8|The wheel mechanism is safe compared to wheel+2 barred mechanism due to its low speed
+||Cost effective|6|cost of rope walking robot with wheel+2 barred mechanism  mechanism is reasonable compared to Wheel mechanism
+||Speed|-4|The wheel mechanism has much higher speed than wheel+2 barred mechanism
+||Light weight|0|wheel+2 barred mechanism based robot has  weight comparable to than wheel mechanism based robot
