@@ -37,13 +37,12 @@ The user inputs the command to unpick|Accepts the input|
 
 
 # Function tree representation
-![capture 100](https://user-images.githubusercontent.com/47033518/53188572-b3d3b300-362b-11e9-833d-8d69cf48c7d2.JPG)
-
+![capture](https://user-images.githubusercontent.com/47033518/53479887-08e64d80-3aa0-11e9-9e84-d067e24c2caa.JPG)
 
 
 
 # Glass box Representation
-![01](https://user-images.githubusercontent.com/47033518/53190091-de733b00-362e-11e9-9562-f6819b0966de.JPG)
+![ggg](https://user-images.githubusercontent.com/47033518/53479745-b60c9600-3a9f-11e9-842c-7793a4dae97a.JPG)
 
 
 
