@@ -65,10 +65,9 @@ Sl. No|Functions|Mean 1|Mean 2|Mean 3|Mean 4
 ![whatsapp image 2019-02-27 at 2 04 30 pm](https://user-images.githubusercontent.com/47033518/53476752-26fc7f80-3a99-11e9-95b9-9309f55a13f9.jpeg)
 
 # Design idea 2:
-![whatsapp image 2019-02-27 at 2 04 31 pm](https://user-images.githubusercontent.com/47033518/53476837-56ab8780-3a99-11e9-88a4-9d51741a3c3e.jpeg)
-
+![degin 2](https://user-images.githubusercontent.com/47033518/53481114-89a64900-3aa2-11e9-8ebd-063d1853dc10.JPG)
 # Design idea 3:
 ![whatsapp image 2019-02-22 at 1 25 42 pm](https://user-images.githubusercontent.com/47033518/53476916-88245300-3a99-11e9-8742-a1be567b94b6.jpeg)
 
 # Design idea 4:
-![whatsapp image 2019-02-27 at 2 03 45 pm](https://user-images.githubusercontent.com/47033518/53476958-a1c59a80-3a99-11e9-9ff3-4afb3051f848.jpeg)
+![desgin 4](https://user-images.githubusercontent.com/47033518/53481298-eace1c80-3aa2-11e9-8f8a-41130953b0a7.JPG)
