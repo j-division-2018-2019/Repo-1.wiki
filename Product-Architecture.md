@@ -40,76 +40,70 @@ Design Idea No|Objective|score given|Justification
 ||Cost effective|-6|rope walking robot with Sliding mechanism is much costlier than Wheel mechanism
 ||Speed|0|Both the wheel and sliding mechanism are of comparable speed
 ||Light weight|3|Sliding robot has light weight than wheel mechanism
-2|Safety|16|The wheel mechanism is not safe compared to four bar mechanism due to its high speed
-||Cost effective|0|cost of rope walking robot with four bar mechanism is comparable to Wheel mechanism
-||Speed|-4|The wheel mechanism has much higher speed than four bar mechanism
-||Light weight|3|Four barred robot has light weight than wheel mechanism based robot
+2|Safety|16|The wheel mechanism is not safe compared to wheel and two bar mechanism  due to its high speed
+||Cost effective|0|cost of rope walking robot with wheel and two bar mechanism  is comparable to Wheel mechanism
+||Speed|-4|The wheel mechanism has much higher speed than wheel and two bar mechanism 
+||Light weight|3|wheel and two bar mechanism  based robot has light weight than wheel mechanism based robot
 3|Safety|DATUM||
 ||Cost effective|DATUM||
 ||Speed|DATUM||
 ||Light weight|DATUM||
-4|Safety|-8|The wheel mechanism is safe compared to wheel and two bar mechanism due to its low speed
-||Cost effective|6|cost of rope walking robot with wheel and two bar mechanism  mechanism is reasonable compared to Wheel mechanism
-||Speed|-4|The wheel mechanism has much higher speed than wheel and two bar mechanism
-||Light weight|0|wheel and two bar mechanism based robot has  weight comparable to than wheel mechanism based robot
+4|Safety|-8|The wheel mechanism is safe compared to four bar mechanism due to its low speed
+||Cost effective|6|cost of rope walking robot with four bar mechanism is reasonable compared to Wheel mechanism
+||Speed|-4|The wheel mechanism has much higher speed than four bar mechanism
+||Light weight|0|Four bar mechanism based robot has  weight comparable to than wheel mechanism based robot
 
 # Identified sub system 
 Slno|Sub system|
 -|-| 
-1| |
-2| |
-3| |
-4| |
+1|User interaction unit |
+2|Payload Handling unit|
+3|Movement unit|
 
 # Interaction Details 
 
 ### Sub system:1
 
-Type of interactions|Sub system 2|sub system 3|sub system 4|
--|-|-|-|
-Energy Interaction| | | |
-Data Interaction| | | |
-Material Interaction| | | |
-Spatial Interaction| | | |
+Type of interactions|Sub system 2|sub system 3
+-|-|-
+Energy Interaction|0|0|
+Data Interaction|1|1|
+Material Interaction|1|0|
+Spatial Interaction|0|1|
 
 # Explanations  
+1.No energy flows from user interaction unit to payload unit and movement unit
 
+2.Data flow as the user inputs signals to accept payload and move on the rope
 
+3.Material i.e, payload flows from user interaction unit to payload handling unit
 
+4.There is a spatial interaction between user interface and payload, Movement unit as signals flows
 
+ ### Sub  system :2
 
-
- ### sub system:2
-Type of interactions|Sub system 1|sub system 3|sub system 4|
--|-|-|-|
-Energy Interaction| | | |
-Data Interaction| | | |
-Material Interaction| | | |
-Spatial Interaction| | | |
+Type of interactions|Sub system 1|sub system 3
+-|-|-
+Energy Interaction|0|0|
+Data Interaction|0|1|
+Material Interaction|0|1|
+Spatial Interaction|0|0|
 
 ### Explanations
+
+1.No energy flows from user interaction unit to payload unit and movement unit
+
+2.Data flow from payload to movement unit as the payload should move on rope
+
+3.Material i.e, payload flows from user payload handling unit to Movement unit
+
+4.There is no spatial interaction between user interface and payload, Movement unit as signals flows
 
 
  ### sub system:3
-Type of interactions|Sub system 1|sub system 2|sub system 4|
--|-|-|-|
-Energy Interaction| | | |
-Data Interaction| | | |
-Material Interaction| | | |
-Spatial Interaction| | | |
-
-### Explanations
-
- ### sub system:4
-Type of interactions|Sub system 1|sub system 2|sub system 3|
--|-|-|-|
-Energy Interaction| | | |
-Data Interaction| | | |
-Material Interaction| | | |
-Spatial Interaction| | | |
-
-### Explanations
-
-
-
-
+Type of interactions|Sub system 1|sub system 2|
+-|-|-
+Energy Interaction|0|0|
+Data Interaction|0|0|
+Material Interaction|0|0|
+Spatial Interaction|0|0|
