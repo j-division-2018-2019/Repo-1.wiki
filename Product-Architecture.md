@@ -53,6 +53,12 @@ Design Idea No|Objective|score given|Justification
 ||Speed|-4|The wheel mechanism has much higher speed than four bar mechanism
 ||Light weight|0|Four bar mechanism based robot has  weight comparable to than wheel mechanism based robot
 
+
+# Clustering of the Glass box into sub systems
+![capture](https://user-images.githubusercontent.com/47033518/53560716-06a0f380-3b73-11e9-88e9-4ce77a0cb32b.JPG)
+
+
+
 # Identified sub system 
 Slno|Sub system|
 -|-| 
