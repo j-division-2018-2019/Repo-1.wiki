@@ -2,7 +2,7 @@
 By Team no 1 of Section-J (EVEN SEMESTER)
 
 # UNDER THE GUIDANCE OF
-  MR SANJEEV KAVALE
+  [Mr.Sanjeev Kavale](https://github.com/sanjeevkavale)
 
  # Need statement  
   "Rope walking robot"
@@ -12,10 +12,10 @@ By Team no 1 of Section-J (EVEN SEMESTER)
 ## Team Members
 slno|Name|Roll no
 -|-|-|
-1|KARTHIK C PATIL|1006
-2|MOHAMMED MUDASSIR SOUDAGAR|1036 
-3|KRUTIKA S NARAYANKAR|1047
-4|MEGHA SOMARADDER|1059
+1|[Karthik C Patil](https://github.com/Karthikcpatil)|1006
+2|[Mohammed Mudassir Soudagar](https://github.com/mudassir1901)|1036
+3|[Krutika S Narayankar](https://github.com/Krutika1047)|1047
+4|[Megha Somaradder](https://github.com/megha1059)|1059
  
 
 
