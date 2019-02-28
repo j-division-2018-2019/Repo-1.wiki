@@ -62,9 +62,9 @@ Design Idea No|Objective|score given|Justification
 # Identified sub system 
 Slno|Sub system|Owners
 -|-|-|
-1|User interaction unit| |
-2|Payload Handling  and Chassis unit| |
-3|Movement unit| |
+1|User interaction unit|[Karthik Patil](https://github.com/Karthikcpatil) |
+2|Payload Handling  and Chassis unit|[Krutika](https://github.com/Krutika1047) |
+3|Movement unit|[Megha](https://github.com/megha1059) And [Mudassir](https://github.com/mudassir1901) |
 
 # Interaction Details 
 
