@@ -60,11 +60,11 @@ Design Idea No|Objective|score given|Justification
 
 
 # Identified sub system 
-Slno|Sub system|
--|-| 
-1|User interaction unit |
-2|Payload Handling unit|
-3|Movement unit|
+Slno|Sub system|Owners
+-|-|-|
+1|User interaction unit| |
+2|Payload Handling  and Chassis unit| |
+3|Movement unit| |
 
 # Interaction Details 
 
