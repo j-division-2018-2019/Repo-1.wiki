@@ -4,6 +4,4 @@ Owners:[Megha ](https://github.com/megha1059) And [Mudassir](https://github.com/
 
 # Bill of materials
 
-# circuit Diagram 
-
 # Flow chart
