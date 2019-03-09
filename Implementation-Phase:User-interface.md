@@ -1,8 +1,11 @@
 Owner:[Karthik Patil](https://github.com/Karthikcpatil)
 # Bill of materials 
-![bom](https://user-images.githubusercontent.com/47033518/54039327-ac460980-41e8-11e9-9f48-4884101e7cb3.JPG)
+![bill](https://user-images.githubusercontent.com/47033518/54070833-4068ad00-428b-11e9-97c9-32024a509171.JPG)
+
 
 # Circuit Diagram
-![mega](https://user-images.githubusercontent.com/47033518/54039477-0a72ec80-41e9-11e9-8281-aaa046aef783.JPG)
+![phase circuit](https://user-images.githubusercontent.com/47033518/54070841-6b530100-428b-11e9-984f-5d4996c76e34.JPG)
+
 # Flow chart
-![flow](https://user-images.githubusercontent.com/47033518/54039688-92f18d00-41e9-11e9-9d5c-fdd80d4054c6.JPG)
+![user phase](https://user-images.githubusercontent.com/47033518/54070820-17481c80-428b-11e9-90fc-8d725129ab4f.JPG)
+
