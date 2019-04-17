@@ -12,8 +12,7 @@ slno| subsystem
 # Bill of Materials of all subsystem
 
 # Flow chart of all Subsystem
-![kar](https://user-images.githubusercontent.com/47033518/56294813-4c2c7680-6149-11e9-924d-8e69f6c1f1b7.jpg)
-
+![kar](https://user-images.githubusercontent.com/47033518/56295399-66b31f80-614a-11e9-8c45-2fe6c81a690b.jpg)
 
 
 ### Final 3d Model of all Subsystem
