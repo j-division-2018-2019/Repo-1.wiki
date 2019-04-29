@@ -3,10 +3,10 @@
 
 
  ## Circuit diagram 
-
+![kru1](https://user-images.githubusercontent.com/47033518/54471092-adbf9500-47d9-11e9-8172-cea5be91f945.JPG)
 
 ## Bill of materials
-S. No.|Parts Name|Material used	|Description about part|Quantity|Fabrication
+Sl.No.|Parts Name|Material used	|Description about part|Quantity|Fabrication
 -|-|-|-|-|-|
 1|Servo motorSG90|------|180 degree rotation|1|------
 2|Nut|------|2 mm (5),4 mm (2),3mm(1)|8|------
@@ -18,7 +18,7 @@ S. No.|Parts Name|Material used	|Description about part|Quantity|Fabrication
 
 
 ## Flow chart
-
+![kru](https://user-images.githubusercontent.com/47130733/54073929-cd732c80-42b2-11e9-9be4-c636cc27cef6.JPG)
 
 # The procedure followed while making the subsystem
 1)
