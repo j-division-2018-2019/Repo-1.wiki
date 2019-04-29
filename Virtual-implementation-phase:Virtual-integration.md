@@ -31,13 +31,13 @@ slno|Part Name|Materials which the part made up off|Discriptoin about part|Quant
 15|Screw|-|3mm(17),2mm(7)|24|-|
 16|Bolt	|-|[M4]50 mm (4), [M5]30mm (4),[M5],25mm(4),[M3] 45mm(4)|16|-|
 17|Nut|-|5 mm (7),3mm (16),4mm(6)|29|-|
-18|-|-|-|-|-|
-19|-|-|-|-|-|
-20|-|-|-|-|-|
-21|-|-|-|-|-|
-22|-|-|-|-|-|
-23|-|-|-|-|-|
-24|-|-|-|-|-|
+18|Servo motorSG90|------|180 degree rotation|1|------
+19|Nut|------|2 mm (5),4 mm (2),3mm(1)|8|------
+20|Bolt|------|2 mm (14),4 mm (2),3 mm (1)|17|------
+21|Screw|------|10mm|4|------
+22|Servo base|Acrylic sheet|80mm*80mm|1|Cutting
+23|Washer|Acrylic sheet|6mm diameter|3|------
+24|Washer|Iron metal|2mm diameter|5|------
 
 # Flow chart of all Subsystem
 ![kar](https://user-images.githubusercontent.com/47033518/56295399-66b31f80-614a-11e9-8c45-2fe6c81a690b.jpg)
