@@ -25,7 +25,7 @@ slno|Part Name|Materials which the part made up off|Discriptoin about part|Quant
 
 
 # circuit Diagram
-![mud_meg](https://user-images.githubusercontent.com/47033518/54471138-54a43100-47da-11e9-90b5-5892261fbae7.JPG)
+![md](https://user-images.githubusercontent.com/47033518/56911803-7ed05a80-6acb-11e9-9d0d-fe3d7f87d133.JPG)
 
 # Flow chart
 ![move](https://user-images.githubusercontent.com/47033518/54255695-1e1eaa00-457f-11e9-9ec2-dd1b0a0a94e9.JPG)
