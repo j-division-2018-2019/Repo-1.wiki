@@ -25,9 +25,7 @@ slno|Part Name|Materials which the part made up off|Discriptoin about part|Quant
 14|Nylon rod|Nylon|0.8cm & 1cm length,6mm diameter|22|Cutting, Drilling|
 15|Screw|-|3mm(17),2mm(7)|24|-|
 16|Bolt	|-|[M4]50 mm (4), [M5]30mm (4),[M5],25mm(4),[M3] 45mm(4)|16|-|
-17|-|-|-|-|-|
-18|-|-|-|-|-|
-19|-|-|-|-|-|
+17|Nut|-|5 mm (7),3mm (16),4mm(6)|29|-|
 
 
 
