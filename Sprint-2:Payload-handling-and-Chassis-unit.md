@@ -28,4 +28,9 @@ Sl.No.|Parts Name|Material used	|Description about part|Quantity|Fabrication
 3)
 
 # Details of the code
+we are going to use the one Servo motorSG90, and with help of the Bluetooth Module as of sprint-3 we made the code using Matlab Simulink 
+![ser_1](https://user-images.githubusercontent.com/47033518/56979649-ee138080-6b97-11e9-9323-08d3da350240.JPG)
+![ser](https://user-images.githubusercontent.com/47033518/56979678-fa97d900-6b97-11e9-8b8a-e3b5b88a72c7.JPG)
+# Picture of Subsystem
 
+# Testing of Subsystem
