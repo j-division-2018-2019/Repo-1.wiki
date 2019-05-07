@@ -36,7 +36,7 @@ slno|Part Name|Materials which the part made up off|Discriptoin about part|Quant
 
 
 # The procedure followed while making the subsystem
-1)Using Autodesk inventor we have created the specific dimensions, cut the cheesy in leaser cutting the machine.
+1)Using Autodesk inventor we have created the specific dimensions, cut the cheesy in laser cutting the machine.
 
 2)Fixing of 60 rpm motors and shaft in their respective holes.
 
@@ -49,9 +49,8 @@ slno|Part Name|Materials which the part made up off|Discriptoin about part|Quant
 6)The last step includes connection of relay, Arduino, Bluetooth.
 # Details of the code
 we are going to use the one DC motor of 60 rpm, and with help of the Bluetooth Module as of sprint-3 we made the code using Matlab Simulink 
-![movee](https://user-images.githubusercontent.com/47033518/56978270-c2db6200-6b94-11e9-84f5-c06a6d56160c.JPG)
-![movee _1JPG](https://user-images.githubusercontent.com/47033518/56978370-ee5e4c80-6b94-11e9-8156-3b51cd7fa9c3.JPG)
+![15](https://user-images.githubusercontent.com/47033518/57275853-52b16c80-70bd-11e9-89e9-83f054f72e2e.JPG)
+![14](https://user-images.githubusercontent.com/47033518/57275883-6ceb4a80-70bd-11e9-9870-8dcc73fe3143.JPG)
 
 # Picture of Subsystem
-
 
