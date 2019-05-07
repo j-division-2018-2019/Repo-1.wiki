@@ -2,6 +2,7 @@
 
 # Planning
  ## 3-D Model
+![04](https://user-images.githubusercontent.com/47033518/57293198-9ddd7680-70e1-11e9-8975-71eeade5ca6e.JPG)
 
  ## Circuit diagram 
 ![md](https://user-images.githubusercontent.com/47033518/56910050-3adb5680-6ac7-11e9-83b7-924b8f33ef61.JPG)
@@ -53,4 +54,8 @@ we are going to use the one DC motor of 60 rpm, and with help of the Bluetooth M
 ![14](https://user-images.githubusercontent.com/47033518/57275883-6ceb4a80-70bd-11e9-9870-8dcc73fe3143.JPG)
 
 # Picture of Subsystem
+![phy3 (2)](https://user-images.githubusercontent.com/47033518/57293309-fdd41d00-70e1-11e9-8ac6-726d57bab2c5.jpg)
 
+![phy1](https://user-images.githubusercontent.com/47033518/57293304-f7de3c00-70e1-11e9-87f9-244a13abb026.jpg)
+# Testing
+The prototype was working on rope
