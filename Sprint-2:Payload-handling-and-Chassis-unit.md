@@ -70,3 +70,5 @@ we are going to use the one Servo motorSG90, and with help of the Bluetooth Modu
 For more Details refer to sprint 1
 # Picture of Subsystem
 
+![000](https://user-images.githubusercontent.com/47033518/57299447-354ac580-70f2-11e9-8cd6-a185e92c3c90.jpg)
+
