@@ -1,6 +1,8 @@
 Owner:[Krutika](https://github.com/Krutika1047)
 
 # 3D-Diagram
+![0](https://user-images.githubusercontent.com/47033518/57297078-455fa680-70ec-11e9-9657-4d9149a3bc44.JPG)
+
 
 # Bill of materials
 Sl.No.|Parts Name|Material used	|Description about part|Quantity|Fabrication
