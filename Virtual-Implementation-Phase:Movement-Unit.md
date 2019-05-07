@@ -1,6 +1,7 @@
 Owners:[Megha ](https://github.com/megha1059) And [Mudassir](https://github.com/mudassir1901)
 
 # 3D Diagram 
+![04](https://user-images.githubusercontent.com/47033518/57293560-b4d09880-70e2-11e9-865e-064c0c8255af.JPG)
 
 # Bill of materials
 slno|Part Name|Materials which the part made up off|Discriptoin about part|Quantity required|Fabrication process
