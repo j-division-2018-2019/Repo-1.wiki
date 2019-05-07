@@ -5,6 +5,11 @@ slno| subsystems |Owners
 2|Movement Unit|[Mudassir](https://github.com/mudassir1901) & [Megha](https://github.com/megha1059)
 3|Payload Handling and Chasis unit|[Krutika](https://github.com/Krutika1047)
 
+# Final 3d Model of all Subsystem
+
+
+![06](https://user-images.githubusercontent.com/47033518/57300168-e3a33a80-70f3-11e9-845a-cf2b1078e7e9.JPG)
+
 # circuit Diagram of all subsystem
 ![final](https://user-images.githubusercontent.com/47033518/54539645-870d8400-49bc-11e9-81d6-c4b412d627c9.JPG)
 
@@ -43,4 +48,3 @@ slno|Part Name|Materials which the part made up off|Discriptoin about part|Quant
 ![kar](https://user-images.githubusercontent.com/47033518/56295399-66b31f80-614a-11e9-8c45-2fe6c81a690b.jpg)
 
 
-### Final 3d Model of all Subsystem
