@@ -22,6 +22,7 @@ Sl.No.|Parts Name|Material used	|Description about part|Quantity|Fabrication
 
 # The procedure followed while making the subsystem
 1)Using Autodesk inventor we have created and cut the specific dimensions of our gripper using a laser cutting the machine.
+
 2)Next step includes joining the gripper using specific nut and bolt.
 
 3)The last step is drilling the Servo SG90 with gears and gluing process.
