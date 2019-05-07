@@ -1,3 +1,4 @@
+![](https://kletech.b-cdn.net/wp-content/uploads/2018/03/KLE-Tech-logo.png)
 ## COURSE PROJECT ON "ROPE WALKING ROBOT"
 By Team no 1 of Section-J (EVEN SEMESTER)
 
