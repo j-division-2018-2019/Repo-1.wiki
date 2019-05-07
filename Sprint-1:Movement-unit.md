@@ -1,4 +1,4 @@
-# Sub System:Movement Unit
+# Sub System: Movement Unit
 
 # Planning
  ## 3-D Model
@@ -36,12 +36,15 @@ slno|Part Name|Materials which the part made up off|Discriptoin about part|Quant
 
 
 # The procedure followed while making the subsystem
-1)
+1)Using Autodesk inventor we have created the specific dimensions, cut the cheesy in leaser cutting the machine.
 
-2)
- 
-3)
+2)Fixing of 60 rpm motors and shaft in their respective holes.
 
+3)Fixing of gears and nylon rod for fine adjustment in the shaft.
+
+4)Next is fixing of the crank, arms along with sleeves, washers.
+
+5)Fixing of screw and nylon rod. *Fixing of Arduino,2 channel relay, Bluetooth module and battery on rope robot.
 # Details of the code
 we are going to use the one DC motor of 60 rpm, and with help of the Bluetooth Module as of sprint-3 we made the code using Matlab Simulink 
 ![movee](https://user-images.githubusercontent.com/47033518/56978270-c2db6200-6b94-11e9-84f5-c06a6d56160c.JPG)
@@ -49,6 +52,4 @@ we are going to use the one DC motor of 60 rpm, and with help of the Bluetooth M
 
 # Picture of Subsystem
 
-
-# Testing of Subsystem
 
