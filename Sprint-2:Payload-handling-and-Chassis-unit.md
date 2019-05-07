@@ -25,7 +25,9 @@ Sl.No.|Parts Name|Material used	|Description about part|Quantity|Fabrication
 
 2)Next step includes joining the gripper using specific nut and bolt.
 
-3)The last step is drilling the Servo SG90 with gears and gluing process.
+3)Next step is drilling the Servo SG90 with gears and gluing process.
+
+4)The last step Connecting the servo motor with the Arduino
 
 # Details of the code
 we are going to use the one Servo motorSG90, and with help of the Bluetooth Module as of sprint-3 we made the code using Matlab Simulink 
