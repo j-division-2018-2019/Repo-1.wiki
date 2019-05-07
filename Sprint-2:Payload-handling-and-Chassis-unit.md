@@ -21,11 +21,10 @@ Sl.No.|Parts Name|Material used	|Description about part|Quantity|Fabrication
 ![kru](https://user-images.githubusercontent.com/47130733/54073929-cd732c80-42b2-11e9-9be4-c636cc27cef6.JPG)
 
 # The procedure followed while making the subsystem
-1)
+1)Using Autodesk inventor we have created and cut the specific dimensions of our gripper using a laser cutting the machine.
+2)Next step includes joining the gripper using specific nut and bolt.
 
-2)
- 
-3)
+3)The last step is drilling the Servo SG90 with gears and gluing process.
 
 # Details of the code
 we are going to use the one Servo motorSG90, and with help of the Bluetooth Module as of sprint-3 we made the code using Matlab Simulink 
@@ -34,3 +33,4 @@ we are going to use the one Servo motorSG90, and with help of the Bluetooth Modu
 # Picture of Subsystem
 
 # Testing of Subsystem
+We check the working of gripper by uploading the servo program in Arduino.
