@@ -12,13 +12,35 @@ There is no requirement for making the 3-D model.
 ## Flow chart
 ![User interface](https://user-images.githubusercontent.com/47033518/56866150-bc61b480-69f3-11e9-815f-351a1aa6a61a.JPG)
 
-# The procedure followed while making the subsystem
+# Building Phase
 1)we created the app using MIT inventor
 
 2)we made the connections according to the circuit diagram
  
 3)We configured the HC-05 Bluetooth module by changing user name and password using Arduino ide 
 
+# Interaction Aspects Of User interface With Other Subsystems
+Type of interactions|Movement Unit|Payload handling unit|
+-|-|-
+Energy Interaction|0|0|
+Data Interaction|1|1|
+Material Interaction|1|0|
+Spatial Interaction|0|1|
+
+# Explanations  
+1.No energy flows from user interaction unit to payload unit and movement unit
+
+2.Data flow as the user inputs signals to accept payload and move on the rope
+
+3.Material i.e, payload flows from user interaction unit to payload handling unit
+
+4.There is a spatial interaction between user interface and payload, Movement unit as signals flows
+
+# Functionality Test Plan
+
+Functions|Planned Input|Procedure|Expected output|Actual Output|Status
+-|-|-|-|-|-|
+Input|Press the buttons|Power supply to the bot and input to start/stop the bot|Bot moves as per the command|Bot moves as per the command|Pass
 # App Details 
 
 ## The view of the screen on the App
@@ -28,4 +50,4 @@ There is no requirement for making the 3-D model.
 
 ![app_code](https://user-images.githubusercontent.com/47033518/56866289-27f85180-69f5-11e9-939d-caa267aa6912.JPG)
 
-# Testing
+
