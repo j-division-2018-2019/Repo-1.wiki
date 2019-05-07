@@ -30,7 +30,7 @@ Light Weight|3|+|+|DATUM|0
 -Score||6|4||12
 Total||5|15|0|3
 
-# The best selected concept is design idea 2
+# The best-selected concept is design idea 2
 
 # Justifications
 
@@ -110,6 +110,13 @@ Spatial Interaction|0|0|
 Type of interactions|Sub system 1|sub system 2|
 -|-|-
 Energy Interaction|0|0|
-Data Interaction|0|0|
+Data Interaction|1|0|
 Material Interaction|0|0|
 Spatial Interaction|0|0|
+1.No energy flows from user interaction unit to payload unit and movement unit
+
+2. Data flow from the user interface to the movement unit as the user inputs the bot to move on the rope
+
+3. There is no Material interaction between the user interface and Movement unit, payload unit 
+
+4. There is no spatial interaction between the user interface and Movement unit, payload unit 
